@@ -6,7 +6,7 @@ export default function LinkList({ links }: { links: LinkItem[] }) {
     <ul className="flex w-full flex-col gap-5">
       {links.map((link) => (
         <li key={link.id}>
-          <LinkCard title={link.title} url={link.url} />
+          <LinkCard title={link.title} url={link.url} emoji={link.emoji} />
         </li>
       ))}
     </ul>
